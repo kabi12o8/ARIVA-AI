@@ -1,0 +1,265 @@
+{
+  "user_id": "67c3c1cc9ba344a99de8ada430fe7c44",
+  "name": "Sam Kabriyal",
+  "profile": {
+    "status": "graduate",
+    "education": "ug",
+    "field": "b.e cse",
+    "skills": [
+      "python"
+    ],
+    "interests": [
+      "ai",
+      "apps",
+      "teaching"
+    ],
+    "strengths": [
+      "problem_solving",
+      "communication",
+      "creativity",
+      "fast_learner"
+    ],
+    "preference": "private",
+    "gap": "lt1",
+    "hours": "5",
+    "goal": "i want become a gen ai enigeer"
+  },
+  "assessment": {
+    "top_careers": [
+      {
+        "id": "fullstack",
+        "title": "Full-Stack Developer",
+        "summary": "Build complete web products: front end, back end, database and deployment.",
+        "match": 36,
+        "skills_to_build": [
+          "HTML/CSS/JavaScript",
+          "React or similar",
+          "Python/Flask or Node",
+          "SQL (PostgreSQL)"
+        ]
+      },
+      {
+        "id": "aiml",
+        "title": "Generative AI / ML Engineer",
+        "summary": "Build intelligent features: LLM apps, RAG pipelines, models and data workflows.",
+        "match": 31,
+        "skills_to_build": [
+          "Python",
+          "ML basics (scikit-learn)",
+          "LLM APIs and prompting",
+          "RAG and vector databases"
+        ]
+      },
+      {
+        "id": "uiux",
+        "title": "UI/UX Designer",
+        "summary": "Design clear, beautiful products people enjoy using.",
+        "match": 31,
+        "skills_to_build": [
+          "Figma",
+          "User research",
+          "Wireframing and prototyping",
+          "Visual design"
+        ]
+      }
+    ],
+    "all_matches": [
+      {
+        "id": "fullstack",
+        "title": "Full-Stack Developer",
+        "summary": "Build complete web products: front end, back end, database and deployment.",
+        "match": 36,
+        "skills_to_build": [
+          "HTML/CSS/JavaScript",
+          "React or similar",
+          "Python/Flask or Node",
+          "SQL (PostgreSQL)"
+        ]
+      },
+      {
+        "id": "aiml",
+        "title": "Generative AI / ML Engineer",
+        "summary": "Build intelligent features: LLM apps, RAG pipelines, models and data workflows.",
+        "match": 31,
+        "skills_to_build": [
+          "Python",
+          "ML basics (scikit-learn)",
+          "LLM APIs and prompting",
+          "RAG and vector databases"
+        ]
+      },
+      {
+        "id": "uiux",
+        "title": "UI/UX Designer",
+        "summary": "Design clear, beautiful products people enjoy using.",
+        "match": 31,
+        "skills_to_build": [
+          "Figma",
+          "User research",
+          "Wireframing and prototyping",
+          "Visual design"
+        ]
+      },
+      {
+        "id": "academia",
+        "title": "Teaching / Research / Academia",
+        "summary": "Teach, mentor and do research at colleges, universities and research labs.",
+        "match": 25,
+        "skills_to_build": [
+          "Subject depth",
+          "Research writing",
+          "Presentation",
+          "Exam preparation (NET/GATE/SET)"
+        ]
+      },
+      {
+        "id": "cyber",
+        "title": "Cyber Security Analyst",
+        "summary": "Defend systems and data: monitor threats, investigate incidents, test and harden applications.",
+        "match": 16,
+        "skills_to_build": [
+          "Networking (TCP/IP, DNS, HTTP)",
+          "Linux",
+          "Python scripting",
+          "SIEM / log analysis"
+        ]
+      },
+      {
+        "id": "data",
+        "title": "Data Analyst",
+        "summary": "Turn raw data into decisions using SQL, Excel, Python and dashboards.",
+        "match": 13,
+        "skills_to_build": [
+          "Excel",
+          "SQL",
+          "Python (pandas)",
+          "Statistics"
+        ]
+      },
+      {
+        "id": "business",
+        "title": "Business / Finance Analyst",
+        "summary": "Support decisions with market, financial and operations analysis.",
+        "match": 8,
+        "skills_to_build": [
+          "Excel modelling",
+          "Financial statements",
+          "SQL",
+          "Presentation skills"
+        ]
+      },
+      {
+        "id": "publicservice",
+        "title": "Public Service (Government careers)",
+        "summary": "Stable, purpose-driven careers in central and state government, banks, railways and PSUs.",
+        "match": 8,
+        "skills_to_build": [
+          "General studies",
+          "Quantitative aptitude",
+          "Reasoning",
+          "English"
+        ]
+      }
+    ],
+    "advice": "Sam Kabriyal, your strengths (Problem solving, Speaking and writing, Creativity, Learning fast) and current skills (Python) point most strongly to Full-Stack Developer (36% match), then Generative AI / ML Engineer and UI/UX Designer. Start by building: HTML/CSS/JavaScript, React or similar, Python/Flask or Node, SQL (PostgreSQL). About your career gap: be honest and short on your resume - show what you learned or built during it, and restart with a small project plus one certificate to prove you are current. Study a little every day instead of a lot once a week, and build one visible project in the first 60 days."
+  },
+  "roadmap": {
+    "primary_career": {
+      "id": "fullstack",
+      "title": "Full-Stack Developer",
+      "steps": [
+        {
+          "title": "Restart plan for career gap",
+          "duration": "Week 1-3",
+          "detail": "Set a fixed daily study slot, refresh basics, update your resume with a short honest gap note, and finish one small project to show you are current."
+        },
+        {
+          "title": "Front-end basics",
+          "detail": "HTML, CSS, JavaScript, responsive layouts.",
+          "duration": "Month 1-2"
+        },
+        {
+          "title": "Back end",
+          "detail": "Flask/Node, REST APIs, authentication, PostgreSQL.",
+          "duration": "Month 3-4"
+        },
+        {
+          "title": "Real projects",
+          "detail": "Build and deploy 3 apps (Vercel/Render), write clean READMEs.",
+          "duration": "Month 5-6"
+        },
+        {
+          "title": "Interview prep",
+          "detail": "DSA basics, system design basics, mock interviews.",
+          "duration": "Month 7-8"
+        },
+        {
+          "title": "Apply",
+          "detail": "Junior Developer / Intern roles; contribute to open source.",
+          "duration": "Month 9+"
+        }
+      ],
+      "resources": [
+        {
+          "name": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org"
+        },
+        {
+          "name": "The Odin Project",
+          "url": "https://www.theodinproject.com"
+        },
+        {
+          "name": "CS50",
+          "url": "https://cs50.harvard.edu"
+        }
+      ]
+    },
+    "backup_career": {
+      "id": "aiml",
+      "title": "Generative AI / ML Engineer",
+      "steps": [
+        {
+          "title": "Python and maths",
+          "detail": "Python, NumPy/pandas, linear algebra and probability refresh.",
+          "duration": "Month 1-2"
+        },
+        {
+          "title": "ML basics",
+          "detail": "Supervised learning, evaluation, scikit-learn projects.",
+          "duration": "Month 3-4"
+        },
+        {
+          "title": "GenAI stack",
+          "detail": "LLM APIs, embeddings, Qdrant/FAISS, RAG chatbots.",
+          "duration": "Month 5-6"
+        }
+      ],
+      "resources": [
+        {
+          "name": "fast.ai",
+          "url": "https://course.fast.ai"
+        },
+        {
+          "name": "Hugging Face Learn",
+          "url": "https://huggingface.co/learn"
+        },
+        {
+          "name": "Qdrant docs",
+          "url": "https://qdrant.tech/documentation/"
+        }
+      ]
+    },
+    "weekly_plan": [
+      "Mon-Fri: 40 min concept learning",
+      "Sat: 1.5 hours practice project",
+      "Sun: 30 min revision"
+    ],
+    "hours_per_week": "under 5",
+    "resume_tips": [
+      "One page, simple layout, projects before certificates.",
+      "Use the exact skills from job descriptions as keywords.",
+      "Add GitHub / portfolio / LinkedIn links."
+    ],
+    "note": "Sam Kabriyal, follow the phases in order. Finish each phase with a small proof of work, and review your progress every Sunday. Consistency beats speed."
+  }
+}

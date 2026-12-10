@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariva AI - Career guide for students and career-gap learners</title>
+<meta name="theme-color" content="#1b130e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Hanken+Grotesk:wght@400;500;700&family=Tiro+Tamil&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/chat.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cards3d.css') }}">
+</head>
+<body>
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#f25c00"/></linearGradient>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 21V10M12 21V4M19 21v-8"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h7a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v14a2 2 0 0 1 2-2h8z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="m3 7 4 4 5-7 5 7 4-4-2 12H5z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-4-2-7-4-9 0 4-4 6-4 12 0 4 3 8 7 8z"/></symbol>
+    <symbol id="i-college" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6M12 10h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.6A8 8 0 1 1 21 12z"/></symbol>
+  </defs>
+</svg>
+
+<div class="app">
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="side" id="side" aria-label="Main navigation">
+    <a class="logo" href="#home" data-tab-link="home" aria-label="ARIVA AI home">
+      <svg viewBox="0 0 48 48" width="46" height="46" aria-hidden="true"><polygon points="24,2 46,46 35,46 24,23 13,46 2,46" fill="url(#lg)"/><polygon points="16,37 32,37 28.6,31 19.4,31" fill="#1b130e"/></svg>
+      <span><b>ARIVA</b><small>Discover Your Path</small></span>
+    </a>
+    <nav id="tabs" aria-label="Sections">
+      <button data-tab="home" class="on"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></button>
+      <button data-tab="assess"><svg class="ic"><use href="#i-compass"/></svg><span>Career Guidance</span></button>
+      <button data-tab="courses"><svg class="ic"><use href="#i-cap"/></svg><span>Courses</span></button>
+      <button data-tab="colleges"><svg class="ic"><use href="#i-bars"/></svg><span>College Finder</span></button>
+      <button data-tab="govt"><svg class="ic"><use href="#i-brief"/></svg><span>Job Opportunities</span></button>
+      <button data-tab="roadmap"><svg class="ic"><use href="#i-layers"/></svg><span>Skill Development</span></button>
+      <button data-tab="resources"><svg class="ic"><use href="#i-book"/></svg><span>Resources</span></button>
+      <button data-tab="about"><svg class="ic"><use href="#i-info"/></svg><span>About</span></button>
+    </nav>
+    <div class="premium">
+      <div class="premium-t"><svg class="ic gold"><use href="#i-crown"/></svg><b>Upgrade to <em>Premium</em></b></div>
+      <p>Get personalized insights, advanced tools &amp; more!</p>
+      <button class="btn btn-sm" id="goPremium" type="button">Go Premium <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="temple" aria-hidden="true"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- ============ CONTENT ============ -->
+  <div class="content">
+    <header class="topbar">
+      <button class="burger" id="burger" type="button" aria-label="Open menu"><svg class="ic"><use href="#i-menu"/></svg></button>
+      <div class="search" id="searchWrap">
+        <svg class="ic"><use href="#i-search"/></svg>
+        <input id="globalSearch" type="search" placeholder="Search courses, careers, skills..." autocomplete="off" aria-label="Search careers, skills and government exams">
+        <div class="dropdown search-results" id="searchResults" hidden></div>
+      </div>
+      <div class="top-right">
+        <div class="menu-wrap">
+          <button class="icon-btn" id="bellBtn" type="button" aria-label="Notifications" aria-expanded="false"><svg class="ic"><use href="#i-bell"/></svg><i class="badge" id="bellBadge" hidden>0</i></button>
+          <div class="dropdown notif" id="notifMenu" hidden></div>
+        </div>
+        <div class="menu-wrap">
+          <button class="user-btn" id="userBtn" type="button" aria-expanded="false"><span class="avatar" id="avatar">?</span><span class="uname" id="userName">Guest</span><svg class="ic sm"><use href="#i-chev"/></svg></button>
+          <div class="dropdown usermenu" id="userMenu" hidden>
+            <button type="button" data-act="details">My saved details</button>
+            <button type="button" data-act="retake">Retake assessment</button>
+            <button type="button" data-act="logout">Sign out</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ---------- HOME ---------- -->
+      <section class="view" id="home" data-panel="home">
+        <div class="hero">
+          <canvas id="stage" aria-hidden="true"></canvas>
+          <div class="hero-art" aria-hidden="true"></div>
+          <div class="hero-copy">
+            <p class="greet" id="greet">Hey there! <span class="wave">👋</span></p>
+            <h1>Discover Your Path.<br>Build <span class="hl">Your Future.</span></h1>
+            <p class="lead">Get personalized career advice, explore courses, and find the best opportunities across India.</p>
+            <button class="btn btn-lg" id="heroStart" type="button">Start Career Assessment <svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+
+        <div class="quick">
+          <button class="qcard" data-go="assess" type="button"><span class="qi"><svg class="ic"><use href="#i-compass"/></svg></span><span class="qt"><b>Career Assessment</b><small>Know your strengths</small></span><span class="qa"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button class="qcard" data-go="courses" type="button"><span class="qi"><svg class="ic"><use href="#i-cap"/></svg></span><span class="qt"><b>Explore Courses</b><small>Find the right course</small></span><span class="qa"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button class="qcard" data-go="govt" type="button"><span class="qi"><svg class="ic"><use href="#i-brief"/></svg></span><span class="qt"><b>Job Opportunities</b><small>Kickstart your career</small></span><span class="qa"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+          <button class="qcard" data-go="colleges" type="button"><span class="qi"><svg class="ic"><use href="#i-college"/></svg></span><span class="qt"><b>Find Colleges</b><small>Your dream college</small></span><span class="qa"><svg class="ic"><use href="#i-arrow"/></svg></span></button>
+        </div>
+
+        <div class="dash">
+          <section class="pcard trending" aria-labelledby="trH">
+            <div class="pcard-h"><h3 id="trH"><svg class="ic fl"><use href="#i-flame"/></svg> Careers to Explore</h3><button class="textlink" data-go="courses" type="button">View All <svg class="ic sm"><use href="#i-arrow"/></svg></button></div>
+            <div class="tgrid" id="trendingOut"><p class="muted">Loading careers...</p></div>
+          </section>
+          <section class="pcard profile" aria-labelledby="prH">
+            <div class="pcard-h"><h3 id="prH"><svg class="ic fl"><use href="#i-chart"/></svg> Your Profile</h3></div>
+            <div class="profile-body">
+              <div class="ring" id="ring" style="--p:0"><svg viewBox="0 0 120 120"><circle class="rt" cx="60" cy="60" r="52"/><circle class="rv" id="ringArc" cx="60" cy="60" r="52"/></svg><div class="ring-t"><b id="ringPct">0%</b></div></div>
+              <ul class="checks" id="checks"></ul>
+            </div>
+            <p class="ring-cap" id="ringCap">Profile Complete</p>
+            <button class="btn btn-block" id="completeProfile" type="button">Complete Profile <svg class="ic"><use href="#i-arrow"/></svg></button>
+          </section>
+        </div>
+
+        <div class="banner">
+          <svg class="trophy" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h28v14c0 9-6 15-14 15S18 31 18 22z" fill="url(#lg)"/><path d="M18 12H8c0 9 4 14 11 15M46 12h10c0 9-4 14-11 15" fill="none" stroke="#ffb347" stroke-width="3"/><rect x="28" y="37" width="8" height="10" fill="#f6a43a"/><rect x="20" y="47" width="24" height="8" rx="2" fill="url(#lg)"/></svg>
+          <div class="banner-t"><b>Your Dreams. Our Guidance.</b><span>“With ARIVA, you're never alone on your career journey.”</span></div>
+        </div>
+      </section>
+
+      <!-- ---------- CAREER GUIDANCE (assessment) ---------- -->
+      <section class="view" id="panel-assess" data-panel="assess" hidden>
+        <div class="view-head"><h2>Career Guidance</h2><p>Answer a few quick questions. Ariva finds your strengths and best-fit careers.</p></div>
+        <div class="pcard intro" id="assessIntro">
+          <div><h3 id="assessIntroT">Start your career assessment</h3><p class="muted" id="assessIntroP">There are no wrong answers. Your answers are saved to your profile so Ariva can build your roadmap.</p></div>
+          <button class="btn" id="beginBtn" type="button">Start Career Assessment <svg class="ic"><use href="#i-arrow"/></svg></button>
+        </div>
+        <div id="assessRun" hidden>
+          <div class="chat" id="chat" aria-live="polite"></div>
+          <div class="answers" id="answers"></div>
+          <div class="result" id="result"></div>
+        </div>
+      </section>
+
+      <!-- ---------- COURSES ---------- -->
+      <section class="view" id="panel-courses" data-panel="courses" hidden>
+        <div class="view-head"><h2>Courses &amp; Career Tracks</h2><p>Skills to build, learning phases and free learning links for every career in Ariva's knowledge base.</p></div>
+        <div class="toolbar"><input id="courseQ" type="search" placeholder="Filter by career or skill" aria-label="Filter career tracks"></div>
+        <div id="coursesOut" class="stack"></div>
+      </section>
+
+      <!-- ---------- COLLEGE FINDER ---------- -->
+      <section class="view" id="panel-colleges" data-panel="colleges" hidden>
+        <div class="view-head"><h2>College Finder</h2><p>Tell Ariva what you want to study. Answers come from Ariva's knowledge base through Ask Ariva.</p></div>
+        <form class="pcard collegeform" id="collegeForm">
+          <label>Course or field<input id="collegeCourse" type="text" maxlength="80" placeholder="e.g. B.E Cyber Security, MBA, Data Science" required></label>
+          <label>Preferred state or city <small>(optional)</small><input id="collegePlace" type="text" maxlength="60" placeholder="e.g. Tamil Nadu, Chennai"></label>
+          <label>Level<select id="collegeLevel"><option value="">Any</option><option value="diploma">Diploma</option><option value="UG">UG</option><option value="PG">PG</option></select></label>
+          <button class="btn" type="submit" id="collegeGo">Find colleges <svg class="ic"><use href="#i-arrow"/></svg></button>
+        </form>
+        <div id="collegeOut" class="stack"></div>
+      </section>
+
+      <!-- ---------- JOB OPPORTUNITIES (government jobs) ---------- -->
+      <section class="view" id="panel-govt" data-panel="govt" hidden>
+        <div class="view-head"><h2>Job Opportunities</h2><p>Government exams matched to your qualification, with eligibility, stages and official websites.</p></div>
+        <div class="toolbar">
+          <select id="govtEdu" aria-label="Education level">
+            <option value="">Use my assessment</option><option value="diploma">Diploma</option>
+            <option value="ug">UG</option><option value="pg">PG</option>
+          </select>
+          <input id="govtQ" type="search" placeholder="Search exam, role or department">
+        </div>
+        <div id="govtOut" class="grid3d"></div>
+      </section>
+
+      <!-- ---------- SKILL DEVELOPMENT (roadmap) ---------- -->
+      <section class="view" id="panel-roadmap" data-panel="roadmap" hidden>
+        <div class="view-head"><h2>Skill Development</h2><p>Your personal roadmap, weekly plan and learning links.</p></div>
+        <div id="roadmapOut" class="empty">Finish the assessment to see your roadmap.</div>
+      </section>
+
+      <!-- ---------- RESOURCES ---------- -->
+      <section class="view" id="panel-resources" data-panel="resources" hidden>
+        <div class="view-head"><h2>Resources</h2><p>Official portals, free learning links and preparation tips.</p></div>
+        <div id="resourcesOut" class="grid3d"></div>
+      </section>
+
+      <!-- ---------- ABOUT ---------- -->
+      <section class="view" id="panel-about" data-panel="about" hidden>
+        <div class="view-head"><h2>About Ariva AI</h2><p>A career guide for UG and PG students and for anyone returning after a career gap.</p></div>
+        <div class="grid3d">
+          <article class="card3d"><h3>What Ariva does</h3><ul><li>Asks a few questions and scores your skills, interests and strengths.</li><li>Recommends best-fit careers and builds a step-by-step roadmap.</li><li>Lists government exams you are eligible for, with official websites.</li><li>Answers questions through Ask Ariva, using a career knowledge base.</li></ul></article>
+          <article class="card3d"><h3>Your data</h3><p>Your answers, assessment result and chat history are stored against your session so your profile and roadmap are still there when you come back.</p></article>
+          <article class="card3d"><h3>Good to know</h3><p>Ariva gives guidance, not guarantees. Always confirm dates, age limits and fees on the official website or notification.</p></article>
+        </div>
+      </section>
+
+      <footer>Ariva AI gives guidance, not guarantees. Confirm dates, age limits and fees on the official website.</footer>
+    </main>
+  </div>
+</div>
+
+<!-- ============ FLOATING ASK ARIVA WIDGET ============ -->
+<button class="fab" id="chatFab" type="button" aria-label="Open Ask Ariva chat" hidden><img src="{{ url_for('static', filename='img/ariva-avatar.png') }}" alt=""></button>
+<section class="widget" id="chatWidget" aria-label="Ask Ariva" hidden>
+  <header class="widget-h">
+    <img class="w-av" src="{{ url_for('static', filename='img/ariva-avatar.png') }}" alt="">
+    <div class="w-t"><b>ARIVA AI</b><small>Your Career Buddy ✨</small></div>
+    <button type="button" id="chatMin" aria-label="Minimize chat"><svg class="ic"><use href="#i-min"/></svg></button>
+    <button type="button" id="chatClose" aria-label="Close chat"><svg class="ic"><use href="#i-x"/></svg></button>
+  </header>
+  <div class="widget-b" id="chatBody">
+    <div class="chat" id="askChat" aria-live="polite"></div>
+    <div class="qchips" id="qchips">
+      <button type="button" class="qchip" data-q="Suggest a career for me">🚀 Suggest a career</button>
+      <button type="button" class="qchip" data-q="Find courses I can take to build career skills">🎓 Find courses</button>
+      <button type="button" class="qchip" data-q="What college options should I look at?">🏛️ College options</button>
+      <button type="button" class="qchip" data-q="Give me study tips">💡 Give me study tips</button>
+      <button type="button" class="qchip" data-q="Plan my career path">🎯 Plan my career path</button>
+    </div>
+    <form id="askForm" class="askbar">
+      <input id="askInput" type="text" placeholder="Type your message..." autocomplete="off" aria-label="Message Ariva">
+      <button class="send" type="submit" aria-label="Send"><svg class="ic"><use href="#i-send"/></svg></button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ NAME / SESSION MODAL (existing /api/session) ============ -->
+<div class="modal" id="nameModal" hidden role="dialog" aria-modal="true" aria-labelledby="nameT">
+  <form id="start" class="modal-card">
+    <h3 id="nameT">Welcome to Ariva AI 👋</h3>
+    <p class="muted">What should Ariva call you? Your answers will be saved under this name.</p>
+    <input id="nameInput" type="text" placeholder="Your name" maxlength="40" autocomplete="given-name" required>
+    <div class="modal-actions"><button type="button" class="btn ghost" id="nameCancel">Not now</button><button type="submit" class="btn">Continue <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+  </form>
+</div>
+<div class="modal" id="detailsModal" hidden role="dialog" aria-modal="true" aria-labelledby="detT">
+  <div class="modal-card"><h3 id="detT">My saved details</h3><div id="detailsBody"></div>
+    <div class="modal-actions"><button type="button" class="btn" id="detailsClose">Close</button></div></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+[
+  {
+    "id": "status",
+    "text": "Where are you right now?",
+    "type": "single",
+    "options": [
+      {
+        "label": "UG student (still studying)",
+        "value": "ug_student"
+      },
+      {
+        "label": "PG student (still studying)",
+        "value": "pg_student"
+      },
+      {
+        "label": "Recently graduated",
+        "value": "graduate"
+      },
+      {
+        "label": "Career gap (1+ year)",
+        "value": "gap"
+      },
+      {
+        "label": "Working, want a change",
+        "value": "working"
+      }
+    ]
+  },
+  {
+    "id": "education",
+    "text": "Your highest qualification (completed or pursuing)?",
+    "type": "single",
+    "options": [
+      {
+        "label": "Diploma",
+        "value": "diploma"
+      },
+      {
+        "label": "UG (B.E / B.Tech / B.Sc / B.Com / BA / BCA ...)",
+        "value": "ug"
+      },
+      {
+        "label": "PG (M.E / M.Tech / MCA / MBA / M.Sc ...)",
+        "value": "pg"
+      }
+    ]
+  },
+  {
+    "id": "field",
+    "text": "What is your degree / branch? (for example: B.E Cyber Security)",
+    "type": "text"
+  },
+  {
+    "id": "skills",
+    "text": "Which skills do you already have? Pick all that apply.",
+    "type": "multi",
+    "options": [
+      {
+        "label": "Python",
+        "tag": "python"
+      },
+      {
+        "label": "Java / C / C++",
+        "tag": "programming"
+      },
+      {
+        "label": "HTML, CSS, JavaScript",
+        "tag": "webdev"
+      },
+      {
+        "label": "SQL / Excel",
+        "tag": "sql"
+      },
+      {
+        "label": "Networking",
+        "tag": "networking"
+      },
+      {
+        "label": "Security basics",
+        "tag": "security"
+      },
+      {
+        "label": "Maths / Statistics",
+        "tag": "maths"
+      },
+      {
+        "label": "Communication / English",
+        "tag": "communication"
+      },
+      {
+        "label": "Design / Creativity",
+        "tag": "design"
+      },
+      {
+        "label": "Teaching / Explaining",
+        "tag": "teaching"
+      }
+    ]
+  },
+  {
+    "id": "interests",
+    "text": "What excites you most? Pick up to 3.",
+    "type": "multi",
+    "options": [
+      {
+        "label": "Protecting systems from hackers",
+        "tag": "security"
+      },
+      {
+        "label": "Finding insights in data",
+        "tag": "data"
+      },
+      {
+        "label": "Building websites and apps",
+        "tag": "apps"
+      },
+      {
+        "label": "AI and automation",
+        "tag": "ai"
+      },
+      {
+        "label": "Teaching and research",
+        "tag": "teaching"
+      },
+      {
+        "label": "Business and money",
+        "tag": "business"
+      },
+      {
+        "label": "Designing experiences",
+        "tag": "design"
+      },
+      {
+        "label": "Serving the public",
+        "tag": "public"
+      }
+    ]
+  },
+  {
+    "id": "strengths",
+    "text": "Which are your strengths? Pick all that apply.",
+    "type": "multi",
+    "options": [
+      {
+        "label": "Analytical thinking",
+        "tag": "analytical"
+      },
+      {
+        "label": "Problem solving",
+        "tag": "problem_solving"
+      },
+      {
+        "label": "Speaking and writing",
+        "tag": "communication"
+      },
+      {
+        "label": "Leadership",
+        "tag": "leadership"
+      },
+      {
+        "label": "Creativity",
+        "tag": "creativity"
+      },
+      {
+        "label": "Patience and attention to detail",
+        "tag": "detail"
+      },
+      {
+        "label": "Learning fast",
+        "tag": "fast_learner"
+      }
+    ]
+  },
+  {
+    "id": "preference",
+    "text": "Which path do you want?",
+    "type": "single",
+    "options": [
+      {
+        "label": "Private / IT job",
+        "value": "private"
+      },
+      {
+        "label": "Government job",
+        "value": "govt"
+      },
+      {
+        "label": "Both - keep options open",
+        "value": "both"
+      }
+    ]
+  },
+  {
+    "id": "gap",
+    "text": "Do you have a career gap?",
+    "type": "single",
+    "options": [
+      {
+        "label": "No gap",
+        "value": "none"
+      },
+      {
+        "label": "Less than 1 year",
+        "value": "lt1"
+      },
+      {
+        "label": "1 to 2 years",
+        "value": "1to2"
+      },
+      {
+        "label": "More than 2 years",
+        "value": "gt2"
+      }
+    ]
+  },
+  {
+    "id": "hours",
+    "text": "How many hours per week can you give to learning?",
+    "type": "single",
+    "options": [
+      {
+        "label": "Under 5",
+        "value": "5"
+      },
+      {
+        "label": "5 to 10",
+        "value": "10"
+      },
+      {
+        "label": "10 to 20",
+        "value": "20"
+      },
+      {
+        "label": "20+",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "id": "goal",
+    "text": "In your own words: what is your dream role or goal?",
+    "type": "text"
+  }
+]

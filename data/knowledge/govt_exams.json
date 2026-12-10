@@ -1,0 +1,327 @@
+[
+  {
+    "id": "upsc",
+    "name": "UPSC Civil Services (IAS/IPS/IFS)",
+    "body": "Union Public Service Commission",
+    "website": "https://upsc.gov.in",
+    "min_education": "ug",
+    "roles": [
+      "IAS",
+      "IPS",
+      "IFS",
+      "IRS"
+    ],
+    "eligibility": "Any degree; age limit and attempts as per the latest notification.",
+    "stages": "Prelims (objective) > Mains (written, 9 papers) > Interview.",
+    "tips": [
+      "Read NCERTs first, then standard books.",
+      "Make current-affairs notes daily; practise answer writing from month 3.",
+      "Choose the optional subject early."
+    ],
+    "prep_months": "12-18",
+    "tags": [
+      "public",
+      "analytical",
+      "communication"
+    ]
+  },
+  {
+    "id": "tnpsc",
+    "name": "TNPSC Group 1 / 2 / 2A / 4",
+    "body": "Tamil Nadu Public Service Commission",
+    "website": "https://www.tnpsc.gov.in",
+    "min_education": "ug",
+    "roles": [
+      "Deputy Collector",
+      "DSP",
+      "Commercial Tax Officer",
+      "VAO / Junior Assistant (Group 4 needs 10th pass)"
+    ],
+    "eligibility": "Group 1, 2 and 2A need a degree; Group 4 needs 10th pass. Check the notification.",
+    "stages": "Prelims > Mains > Interview (varies by group); Group 4 is a single written exam.",
+    "tips": [
+      "Tamil eligibility paper is compulsory - qualify it first.",
+      "Study Tamil Nadu history, culture and Samacheer textbooks.",
+      "Take previous-year papers as mock tests."
+    ],
+    "prep_months": "8-12",
+    "tags": [
+      "public",
+      "analytical"
+    ]
+  },
+  {
+    "id": "ssc_cgl",
+    "name": "SSC CGL",
+    "body": "Staff Selection Commission",
+    "website": "https://ssc.gov.in",
+    "min_education": "ug",
+    "roles": [
+      "Income Tax Inspector",
+      "Auditor",
+      "Assistant Section Officer",
+      "Statistical Investigator"
+    ],
+    "eligibility": "Any degree (some posts need maths/commerce).",
+    "stages": "Tier 1 > Tier 2 > document verification (skill test for some posts).",
+    "tips": [
+      "Quant, reasoning, English and GA carry equal importance.",
+      "Solve 1 sectional test daily; track accuracy and speed."
+    ],
+    "prep_months": "6-10",
+    "tags": [
+      "public",
+      "maths",
+      "analytical"
+    ]
+  },
+  {
+    "id": "ibps_po",
+    "name": "IBPS PO / Clerk",
+    "body": "Institute of Banking Personnel Selection",
+    "website": "https://www.ibps.in",
+    "min_education": "ug",
+    "roles": [
+      "Probationary Officer",
+      "Clerk in public sector banks"
+    ],
+    "eligibility": "Any degree; age limit per notification.",
+    "stages": "Prelims > Mains > Interview (PO); Prelims > Mains (Clerk).",
+    "tips": [
+      "Practise speed in reasoning and quant.",
+      "Read a business newspaper for banking awareness."
+    ],
+    "prep_months": "4-8",
+    "tags": [
+      "business",
+      "maths",
+      "public"
+    ]
+  },
+  {
+    "id": "sbi_po",
+    "name": "SBI PO / Clerk",
+    "body": "State Bank of India",
+    "website": "https://sbi.co.in/web/careers",
+    "min_education": "ug",
+    "roles": [
+      "Probationary Officer",
+      "Junior Associate"
+    ],
+    "eligibility": "Any degree; final-year students can often apply if they pass by the stated date.",
+    "stages": "Prelims > Mains > Psychometric test / Group exercise > Interview.",
+    "tips": [
+      "Apply only through sbi.co.in/web/careers.",
+      "Practise descriptive English writing."
+    ],
+    "prep_months": "4-8",
+    "tags": [
+      "business",
+      "maths",
+      "public"
+    ]
+  },
+  {
+    "id": "rbi_b",
+    "name": "RBI Grade B",
+    "body": "Reserve Bank of India",
+    "website": "https://www.rbi.org.in",
+    "min_education": "ug",
+    "roles": [
+      "Grade B Officer (General / DEPR / DSIM)"
+    ],
+    "eligibility": "Graduation with minimum marks; PG for DEPR/DSIM streams.",
+    "stages": "Phase 1 > Phase 2 > Interview.",
+    "tips": [
+      "Economics, finance and management are the core subjects.",
+      "Follow RBI and Budget updates regularly."
+    ],
+    "prep_months": "8-12",
+    "tags": [
+      "business",
+      "analytical",
+      "maths",
+      "data"
+    ]
+  },
+  {
+    "id": "rrb",
+    "name": "RRB NTPC / Technical posts",
+    "body": "Railway Recruitment Boards",
+    "website": "https://indianrailways.gov.in",
+    "min_education": "diploma",
+    "roles": [
+      "Station Master",
+      "Goods Guard",
+      "Junior Engineer (diploma/degree)"
+    ],
+    "eligibility": "Varies by post: 12th, diploma or degree.",
+    "stages": "CBT 1 > CBT 2 > Aptitude / Skill test > Document verification.",
+    "tips": [
+      "Prepare maths and general science from NCERT level.",
+      "Use the official RRB regional websites for notices."
+    ],
+    "prep_months": "4-8",
+    "tags": [
+      "public",
+      "detail"
+    ]
+  },
+  {
+    "id": "gate",
+    "name": "GATE (for PSUs and M.Tech)",
+    "body": "Organised by a rotating IIT / IISc",
+    "website": "",
+    "min_education": "ug",
+    "roles": [
+      "PSU Engineer Trainee (via GATE score)",
+      "M.Tech admission with scholarship"
+    ],
+    "eligibility": "B.E / B.Tech / B.Sc (final year allowed) as per brochure.",
+    "stages": "Single computer-based test; score is used for admissions and PSU hiring.",
+    "tips": [
+      "Core subject depth matters most.",
+      "Solve previous-year papers; use NPTEL lectures."
+    ],
+    "prep_months": "6-12",
+    "tags": [
+      "analytical",
+      "maths",
+      "programming"
+    ]
+  },
+  {
+    "id": "ugcnet",
+    "name": "UGC NET / TN SET",
+    "body": "National Testing Agency",
+    "website": "https://ugcnet.nta.nic.in",
+    "min_education": "pg",
+    "roles": [
+      "Assistant Professor",
+      "Junior Research Fellowship"
+    ],
+    "eligibility": "Master's degree (final-year allowed) with minimum marks.",
+    "stages": "Paper 1 (teaching and research aptitude) + Paper 2 (subject).",
+    "tips": [
+      "Paper 1 is common to all - score high there.",
+      "Follow the official syllabus unit-wise."
+    ],
+    "prep_months": "6-9",
+    "tags": [
+      "teaching",
+      "analytical"
+    ]
+  },
+  {
+    "id": "ctet",
+    "name": "CTET / TN TET",
+    "body": "CBSE / Teacher Recruitment Board TN",
+    "website": "https://ctet.nic.in",
+    "min_education": "ug",
+    "roles": [
+      "Primary / Secondary school teacher"
+    ],
+    "eligibility": "Degree with B.Ed / D.El.Ed as per level.",
+    "stages": "Paper 1 (classes 1-5) and Paper 2 (classes 6-8).",
+    "tips": [
+      "Child development and pedagogy is scoring.",
+      "Also check trb.tn.gov.in for Tamil Nadu recruitment."
+    ],
+    "prep_months": "3-6",
+    "tags": [
+      "teaching",
+      "communication"
+    ]
+  },
+  {
+    "id": "trb",
+    "name": "TN TRB (College / School teacher recruitment)",
+    "body": "Teachers Recruitment Board, Tamil Nadu",
+    "website": "https://trb.tn.gov.in",
+    "min_education": "pg",
+    "roles": [
+      "Assistant Professor in Arts and Science colleges",
+      "PG Assistant"
+    ],
+    "eligibility": "PG with required qualification; check each notification.",
+    "stages": "Written exam > Certificate verification.",
+    "tips": [
+      "Subject mastery plus teaching aptitude.",
+      "Follow trb.tn.gov.in for announcements."
+    ],
+    "prep_months": "6-9",
+    "tags": [
+      "teaching",
+      "analytical"
+    ]
+  },
+  {
+    "id": "nda_cds",
+    "name": "CDS (Defence officer entry)",
+    "body": "UPSC",
+    "website": "https://upsc.gov.in",
+    "min_education": "ug",
+    "roles": [
+      "Officer in Army / Navy / Air Force"
+    ],
+    "eligibility": "Degree (final-year allowed for some academies); age and fitness criteria apply.",
+    "stages": "Written exam > SSB interview > Medical.",
+    "tips": [
+      "Start physical fitness now.",
+      "SSB tests personality, so practise group tasks."
+    ],
+    "prep_months": "6-9",
+    "tags": [
+      "public",
+      "leadership"
+    ]
+  },
+  {
+    "id": "nic_cert",
+    "name": "Technical government roles (NIC, CERT-In, DRDO, ISRO, NCIIPC)",
+    "body": "Central government organisations",
+    "website": "https://www.nic.in",
+    "min_education": "ug",
+    "roles": [
+      "Scientist / Engineer",
+      "Cyber Security Specialist",
+      "Technical Officer"
+    ],
+    "eligibility": "B.E / B.Tech / M.Tech in CS, IT, ECE or related fields; many use GATE or their own tests.",
+    "stages": "Written test / GATE score > Interview.",
+    "tips": [
+      "Follow the careers pages of nic.in, drdo.gov.in, isro.gov.in and cert-in.org.in.",
+      "Strong fundamentals in networking, OS and algorithms win interviews."
+    ],
+    "prep_months": "6-12",
+    "tags": [
+      "security",
+      "programming",
+      "networking",
+      "ai",
+      "public"
+    ]
+  },
+  {
+    "id": "tnusrb",
+    "name": "TNUSRB (Police Sub-Inspector, Constable)",
+    "body": "Tamil Nadu Uniformed Services Recruitment Board",
+    "website": "https://www.tnusrb.tn.gov.in",
+    "min_education": "ug",
+    "roles": [
+      "Sub-Inspector",
+      "Police Constable (12th pass)"
+    ],
+    "eligibility": "Degree for SI; physical standards apply.",
+    "stages": "Written exam > Physical tests > Viva voce.",
+    "tips": [
+      "Train for the physical test alongside written preparation.",
+      "Check eligibility only on the official site."
+    ],
+    "prep_months": "4-8",
+    "tags": [
+      "public",
+      "leadership"
+    ]
+  }
+]

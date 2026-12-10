@@ -1,0 +1,463 @@
+[
+  {
+    "id": "cyber",
+    "title": "Cyber Security Analyst",
+    "tags": [
+      "security",
+      "networking",
+      "python",
+      "problem_solving",
+      "detail",
+      "analytical"
+    ],
+    "summary": "Defend systems and data: monitor threats, investigate incidents, test and harden applications.",
+    "skills": [
+      "Networking (TCP/IP, DNS, HTTP)",
+      "Linux",
+      "Python scripting",
+      "SIEM / log analysis",
+      "Web app security (OWASP Top 10)"
+    ],
+    "roadmap": [
+      {
+        "title": "Foundations",
+        "detail": "Learn networking, Linux command line and basic Python.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "Security core",
+        "detail": "Study OWASP Top 10, cryptography basics, threat types; practise on TryHackMe.",
+        "duration": "Month 3-4"
+      },
+      {
+        "title": "Hands-on labs",
+        "detail": "Do beginner CTFs, set up a home lab, write simple recon/scan scripts.",
+        "duration": "Month 5-6"
+      },
+      {
+        "title": "Certification and portfolio",
+        "detail": "Prepare for CompTIA Security+ or CEH; publish write-ups on GitHub/blog.",
+        "duration": "Month 7-8"
+      },
+      {
+        "title": "Apply",
+        "detail": "Target SOC Analyst, VAPT Trainee and Security Analyst roles; add internships.",
+        "duration": "Month 9+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "TryHackMe",
+        "url": "https://tryhackme.com"
+      },
+      {
+        "name": "OWASP",
+        "url": "https://owasp.org"
+      },
+      {
+        "name": "NPTEL",
+        "url": "https://nptel.ac.in"
+      },
+      {
+        "name": "CERT-In",
+        "url": "https://www.cert-in.org.in"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Data Analyst",
+    "tags": [
+      "data",
+      "sql",
+      "maths",
+      "analytical",
+      "detail",
+      "python",
+      "communication"
+    ],
+    "summary": "Turn raw data into decisions using SQL, Excel, Python and dashboards.",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Python (pandas)",
+      "Statistics",
+      "Power BI / Tableau",
+      "Storytelling with data"
+    ],
+    "roadmap": [
+      {
+        "title": "Spreadsheet and SQL",
+        "detail": "Master Excel formulas, pivots and SQL joins/aggregations.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "Python for data",
+        "detail": "Learn pandas, NumPy, matplotlib; clean a messy dataset.",
+        "duration": "Month 2-4"
+      },
+      {
+        "title": "Statistics and BI",
+        "detail": "Learn descriptive stats, A/B testing, then build Power BI or Tableau dashboards.",
+        "duration": "Month 4-5"
+      },
+      {
+        "title": "Portfolio",
+        "detail": "Build 3 projects (sales, HR, public data) and publish on GitHub + a dashboard link.",
+        "duration": "Month 6-7"
+      },
+      {
+        "title": "Apply",
+        "detail": "Target Data Analyst, BI Analyst and Reporting Analyst roles.",
+        "duration": "Month 8+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Kaggle Learn",
+        "url": "https://www.kaggle.com/learn"
+      },
+      {
+        "name": "Google Data Analytics (Coursera)",
+        "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+      },
+      {
+        "name": "Naan Mudhalvan",
+        "url": "https://www.naanmudhalvan.tn.gov.in"
+      }
+    ]
+  },
+  {
+    "id": "fullstack",
+    "title": "Full-Stack Developer",
+    "tags": [
+      "apps",
+      "webdev",
+      "programming",
+      "python",
+      "problem_solving",
+      "creativity",
+      "fast_learner"
+    ],
+    "summary": "Build complete web products: front end, back end, database and deployment.",
+    "skills": [
+      "HTML/CSS/JavaScript",
+      "React or similar",
+      "Python/Flask or Node",
+      "SQL (PostgreSQL)",
+      "Git and deployment"
+    ],
+    "roadmap": [
+      {
+        "title": "Front-end basics",
+        "detail": "HTML, CSS, JavaScript, responsive layouts.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "Back end",
+        "detail": "Flask/Node, REST APIs, authentication, PostgreSQL.",
+        "duration": "Month 3-4"
+      },
+      {
+        "title": "Real projects",
+        "detail": "Build and deploy 3 apps (Vercel/Render), write clean READMEs.",
+        "duration": "Month 5-6"
+      },
+      {
+        "title": "Interview prep",
+        "detail": "DSA basics, system design basics, mock interviews.",
+        "duration": "Month 7-8"
+      },
+      {
+        "title": "Apply",
+        "detail": "Junior Developer / Intern roles; contribute to open source.",
+        "duration": "Month 9+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "freeCodeCamp",
+        "url": "https://www.freecodecamp.org"
+      },
+      {
+        "name": "The Odin Project",
+        "url": "https://www.theodinproject.com"
+      },
+      {
+        "name": "CS50",
+        "url": "https://cs50.harvard.edu"
+      }
+    ]
+  },
+  {
+    "id": "aiml",
+    "title": "Generative AI / ML Engineer",
+    "tags": [
+      "ai",
+      "python",
+      "maths",
+      "analytical",
+      "problem_solving",
+      "fast_learner",
+      "data"
+    ],
+    "summary": "Build intelligent features: LLM apps, RAG pipelines, models and data workflows.",
+    "skills": [
+      "Python",
+      "ML basics (scikit-learn)",
+      "LLM APIs and prompting",
+      "RAG and vector databases",
+      "Flask/FastAPI deployment"
+    ],
+    "roadmap": [
+      {
+        "title": "Python and maths",
+        "detail": "Python, NumPy/pandas, linear algebra and probability refresh.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "ML basics",
+        "detail": "Supervised learning, evaluation, scikit-learn projects.",
+        "duration": "Month 3-4"
+      },
+      {
+        "title": "GenAI stack",
+        "detail": "LLM APIs, embeddings, Qdrant/FAISS, RAG chatbots.",
+        "duration": "Month 5-6"
+      },
+      {
+        "title": "Deploy and showcase",
+        "detail": "Ship 2 RAG apps with a live demo link and clear metrics.",
+        "duration": "Month 7-8"
+      },
+      {
+        "title": "Apply",
+        "detail": "Target GenAI Developer, ML Engineer Intern, AI Application Engineer roles.",
+        "duration": "Month 9+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "fast.ai",
+        "url": "https://course.fast.ai"
+      },
+      {
+        "name": "Hugging Face Learn",
+        "url": "https://huggingface.co/learn"
+      },
+      {
+        "name": "Qdrant docs",
+        "url": "https://qdrant.tech/documentation/"
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "title": "Business / Finance Analyst",
+    "tags": [
+      "business",
+      "sql",
+      "maths",
+      "communication",
+      "analytical",
+      "leadership"
+    ],
+    "summary": "Support decisions with market, financial and operations analysis.",
+    "skills": [
+      "Excel modelling",
+      "Financial statements",
+      "SQL",
+      "Presentation skills",
+      "Domain knowledge"
+    ],
+    "roadmap": [
+      {
+        "title": "Core finance",
+        "detail": "Accounting basics, financial statements, ratios.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "Tools",
+        "detail": "Advanced Excel, SQL, Power BI.",
+        "duration": "Month 3-4"
+      },
+      {
+        "title": "Case practice",
+        "detail": "Solve business cases, build a small valuation or sales model.",
+        "duration": "Month 5-6"
+      },
+      {
+        "title": "Apply",
+        "detail": "Business Analyst, Finance Associate, Operations Analyst roles.",
+        "duration": "Month 7+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "NPTEL",
+        "url": "https://nptel.ac.in"
+      },
+      {
+        "name": "SWAYAM",
+        "url": "https://swayam.gov.in"
+      }
+    ]
+  },
+  {
+    "id": "uiux",
+    "title": "UI/UX Designer",
+    "tags": [
+      "design",
+      "creativity",
+      "apps",
+      "communication",
+      "detail"
+    ],
+    "summary": "Design clear, beautiful products people enjoy using.",
+    "skills": [
+      "Figma",
+      "User research",
+      "Wireframing and prototyping",
+      "Visual design",
+      "Basic HTML/CSS"
+    ],
+    "roadmap": [
+      {
+        "title": "Design basics",
+        "detail": "Layout, colour, typography; learn Figma.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "UX process",
+        "detail": "User research, flows, wireframes, usability tests.",
+        "duration": "Month 3-4"
+      },
+      {
+        "title": "Case studies",
+        "detail": "Publish 3 case studies in a portfolio site.",
+        "duration": "Month 5-6"
+      },
+      {
+        "title": "Apply",
+        "detail": "Junior UI/UX Designer, Product Designer intern roles.",
+        "duration": "Month 7+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Figma Learn",
+        "url": "https://help.figma.com"
+      },
+      {
+        "name": "Google UX Design (Coursera)",
+        "url": "https://www.coursera.org/professional-certificates/google-ux-design"
+      }
+    ]
+  },
+  {
+    "id": "academia",
+    "title": "Teaching / Research / Academia",
+    "tags": [
+      "teaching",
+      "communication",
+      "analytical",
+      "detail",
+      "leadership"
+    ],
+    "summary": "Teach, mentor and do research at colleges, universities and research labs.",
+    "skills": [
+      "Subject depth",
+      "Research writing",
+      "Presentation",
+      "Exam preparation (NET/GATE/SET)"
+    ],
+    "roadmap": [
+      {
+        "title": "Choose subject",
+        "detail": "Pick a speciality and read recent papers.",
+        "duration": "Month 1-2"
+      },
+      {
+        "title": "Qualify",
+        "detail": "Prepare for UGC NET / TN SET / GATE.",
+        "duration": "Month 3-9"
+      },
+      {
+        "title": "Experience",
+        "detail": "Do guest lectures, tutoring or research assistantships.",
+        "duration": "Month 6-12"
+      },
+      {
+        "title": "Apply",
+        "detail": "Assistant Professor, Research Fellow, PhD admissions.",
+        "duration": "Month 12+"
+      }
+    ],
+    "resources": [
+      {
+        "name": "UGC NET (NTA)",
+        "url": "https://ugcnet.nta.nic.in"
+      },
+      {
+        "name": "SWAYAM",
+        "url": "https://swayam.gov.in"
+      }
+    ]
+  },
+  {
+    "id": "publicservice",
+    "title": "Public Service (Government careers)",
+    "tags": [
+      "public",
+      "leadership",
+      "communication",
+      "analytical",
+      "detail"
+    ],
+    "summary": "Stable, purpose-driven careers in central and state government, banks, railways and PSUs.",
+    "skills": [
+      "General studies",
+      "Quantitative aptitude",
+      "Reasoning",
+      "English",
+      "Optional subject / technical subject"
+    ],
+    "roadmap": [
+      {
+        "title": "Pick target exams",
+        "detail": "Match exams to your qualification (see Government Jobs tab).",
+        "duration": "Week 1-2"
+      },
+      {
+        "title": "Syllabus and pattern",
+        "detail": "Download the official notification and syllabus; plan topic-wise.",
+        "duration": "Month 1"
+      },
+      {
+        "title": "Prepare",
+        "detail": "Daily study blocks, weekly tests, monthly revision.",
+        "duration": "Month 2-8"
+      },
+      {
+        "title": "Mock tests",
+        "detail": "Take full-length mocks, analyse mistakes weekly.",
+        "duration": "Month 6-10"
+      },
+      {
+        "title": "Apply and appear",
+        "detail": "Apply only on official websites; keep documents ready.",
+        "duration": "As notified"
+      }
+    ],
+    "resources": [
+      {
+        "name": "National Career Service",
+        "url": "https://www.ncs.gov.in"
+      },
+      {
+        "name": "Employment News",
+        "url": "https://www.employmentnews.gov.in"
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+/* shared chat bubbles (assessment + Ask Ariva) */
+.chat{display:flex;flex-direction:column;gap:.7rem;max-height:52vh;overflow:auto;padding:1rem;background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.chat:empty{display:none}
+.msg{max-width:82%;padding:.7rem 1rem;border-radius:18px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45}
+.msg.bot{align-self:flex-start;background:#fff0e1;color:var(--ink);border-top-left-radius:5px}
+.msg.me{align-self:flex-end;background:var(--grad);color:#fff;border-top-right-radius:5px;font-weight:500}
+.msg.typing{opacity:.7;font-style:italic}
+.answers{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;align-items:center}
+.answers:empty{display:none}
+.chip{background:#fff;border:1.5px solid #ffc89a;color:var(--ink);border-radius:999px;padding:.55rem 1.05rem;font:500 .98rem var(--body);cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.chip:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.chip.sel{background:var(--grad);color:#fff;border-color:transparent}
+.answers input[type=text]{flex:0 1 420px}
+.result{margin-top:1.5rem}
+.bar{height:10px;border-radius:99px;background:#ffe3cd;overflow:hidden;margin:.4rem 0 .6rem}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange-2),var(--orange-deep));border-radius:99px}
+
+/* ---------- floating Ask Ariva widget ---------- */
+.widget{position:fixed;right:22px;bottom:22px;z-index:60;width:344px;max-height:min(580px,calc(100vh - 44px));display:flex;flex-direction:column;
+  background:#fff;border-radius:24px;box-shadow:0 30px 60px -20px rgba(90,40,0,.55),0 0 0 1px rgba(255,150,60,.18);overflow:hidden;animation:pop .28s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.widget-h{display:flex;align-items:center;gap:.7rem;padding:.9rem 1rem;background:#fff;border-bottom:1px solid var(--line)}
+.w-av{width:44px;height:44px;border-radius:50%;flex:none}
+.w-t{flex:1;min-width:0}.w-t b{display:block;font:800 1.05rem/1.1 var(--display)}.w-t small{color:var(--muted)}
+.widget-h button{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:0;background:#f4ebe3;color:var(--ink);cursor:pointer;transition:background .15s}
+.widget-h button:hover{background:#ffd9b8}
+.widget-b{display:flex;flex-direction:column;min-height:0;flex:1;background:#fff8f1}
+.widget.min .widget-b{display:none}
+.widget .chat{border:0;box-shadow:none;border-radius:0;background:transparent;max-height:none;flex:1;min-height:110px;overflow:auto;padding:.9rem 1rem .4rem}
+.widget .chat:empty{display:flex}
+.widget .msg{max-width:88%;font-size:.95rem}
+.widget .msg.bot{background:#fff;box-shadow:0 4px 14px -10px rgba(120,60,0,.5)}
+.qchips{display:flex;flex-wrap:wrap;gap:.45rem;padding:.2rem 1rem .6rem;flex:none}
+.qchip{background:#fff;border:1.5px solid #ffd2a8;border-radius:999px;padding:.4rem .8rem;font:600 .86rem var(--body);cursor:pointer;color:var(--ink);transition:transform .15s,background .15s}
+.qchip:hover{transform:translateY(-2px);background:#fff0e1}
+.askbar{display:flex;gap:.6rem;padding:.7rem 1rem 1rem}
+.askbar input{flex:1;border-radius:999px;padding:.7rem 1rem}
+.send{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#fff;cursor:pointer;flex:none;box-shadow:0 8px 18px -8px rgba(240,90,0,.8);transition:transform .15s}
+.send:hover{transform:scale(1.07)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:60;width:64px;height:64px;border-radius:50%;border:0;padding:0;background:#fff;cursor:pointer;
+  box-shadow:0 16px 32px -10px rgba(240,90,0,.7),0 0 0 3px #ff9a3a;animation:pop .3s ease both}
+.fab img{width:100%;height:100%;border-radius:50%;display:block}
+@media (max-width:560px){
+  .widget{right:10px;left:10px;bottom:10px;width:auto;max-height:calc(100vh - 90px)}
+  .fab{right:14px;bottom:14px}
+}
+
+
+/* Career assessment text input: keep typed characters visibly readable */
+.answers input[type="text"] {
+  color: #1f1611 !important;
+  -webkit-text-fill-color: #1f1611 !important;
+  caret-color: #f05a00 !important;
+  opacity: 1 !important;
+  background-color: #fff !important;
+  text-shadow: none !important;
+}
+.answers input[type="text"]::placeholder {
+  color: #a3917f !important;
+  -webkit-text-fill-color: #a3917f !important;
+  opacity: 1 !important;
+}

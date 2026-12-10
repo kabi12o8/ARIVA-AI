@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ 'Create account' if mode == 'register' else 'Sign in' }} | ARIVA AI</title><link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}"></head>
+<body><main class="auth-shell"><section class="auth-brand"><div class="brand-mark">A</div><div class="brand-name">ARIVA</div><div class="brand-tag">Discover Your Path</div><div class="brand-art" aria-hidden="true"><span>✦</span><span>⌁</span><span>◈</span></div><p>Your journey to the right career starts here.</p></section>
+<section class="auth-panel"><div class="auth-card"><div class="mobile-brand"><b>ARIVA</b><span>Discover Your Path</span></div>
+{% if mode == 'register' %}<h1>Create your account</h1><p class="sub">Start building your future with ARIVA AI.</p><form method="post" action="{{ url_for('register') }}">
+<label>Full name<input name="name" type="text" placeholder="Enter your full name" maxlength="120" autocomplete="name" required></label>
+<label>Email address<input name="email" type="email" placeholder="you@example.com" maxlength="255" autocomplete="email" required></label>
+<label>Password<input name="password" type="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required></label>
+<label>Confirm password<input name="confirm_password" type="password" placeholder="Re-enter your password" minlength="8" autocomplete="new-password" required></label>
+<button class="submit" type="submit">Create Account <span>→</span></button></form><p class="switch">Already have an account? <a href="{{ url_for('login') }}">Sign in</a></p>
+{% else %}<h1>Welcome back!</h1><p class="sub">Sign in to continue your career journey.</p><form method="post" action="{{ url_for('login') }}">
+<label>Email address<input name="email" type="email" placeholder="Enter your email" autocomplete="username" required></label>
+<label>Password<input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required></label>
+<div class="form-meta"><label class="remember"><input type="checkbox" name="remember" value="1"> Remember me</label></div>
+<button class="submit" type="submit">Sign In <span>→</span></button></form><p class="switch">Don't have an account? <a href="{{ url_for('register') }}">Create account</a></p>{% endif %}
+{% if error %}<div class="error" role="alert">{{ error }}</div>{% endif %}
+</div><footer>ARIVA AI gives guidance, not guarantees. Confirm details on official websites.</footer></section></main>
+<script>document.querySelectorAll('input[type=password]').forEach((el)=>{el.addEventListener('keydown',e=>{if(e.key==='Enter')el.form.requestSubmit()})});</script></body></html>

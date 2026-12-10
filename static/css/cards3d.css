@@ -1,0 +1,31 @@
+.grid3d{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem;perspective:1200px}
+.card3d{position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .2s ease-out,box-shadow .2s;background:rgba(255,255,255,.92);
+  border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:1.2rem;color:var(--ink);
+  box-shadow:var(--shadow)}
+.card3d:hover{box-shadow:var(--shadow-lg)}
+.card3d>*{transform:translateZ(14px)}
+.card3d h3{font-weight:800}
+.card3d small{color:var(--muted)}
+.card3d ul{padding-left:1.1rem;margin:.5rem 0}
+.card3d li{margin-bottom:.25rem}
+.tag{display:inline-block;background:#ffe9d6;color:var(--orange-deep);border-radius:99px;padding:.12rem .65rem;font-size:.85rem;font-weight:600;margin:0 .3rem .3rem 0}
+.link{display:inline-block;margin:.15rem 0;font-weight:700}
+/* roadmap staircase: each step is a slab that steps forward */
+.stairs{display:flex;flex-direction:column;gap:.9rem;perspective:1400px}
+.step3d{transform:rotateY(-5deg) translateX(calc(var(--i)*14px));transform-origin:left center;transition:transform .25s}
+.step3d:hover{transform:rotateY(0) translateX(calc(var(--i)*14px + 8px))}
+.step3d .card3d{--rx:0deg}
+.when{color:var(--orange-deep);font-weight:700}
+/* course / career track cards */
+details.track{background:rgba(255,255,255,.92);border-radius:var(--radius);box-shadow:var(--shadow);padding:0}
+details.track>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:1rem;padding:1.1rem 1.3rem}
+details.track>summary::-webkit-details-marker{display:none}
+details.track>summary h3{margin:0;flex:1}
+details.track>summary .ic{transition:transform .2s;color:var(--orange-deep)}
+details.track[open]>summary .ic{transform:rotate(180deg)}
+.track-body{padding:0 1.3rem 1.3rem;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.track-body h4{margin:0 0 .4rem;font:700 .8rem var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.track-body ol{margin:0;padding-left:1.2rem}
+.track-body li{margin-bottom:.35rem}
+@media (max-width:640px){.step3d{transform:none}.msg{max-width:92%}}
